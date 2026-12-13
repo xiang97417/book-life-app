@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "穿書人生",
+    "slug": "book-life",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "booklife",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#14173F"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.laotuo.booklife"
+    },
+    "android": {
+      "package": "com.laotuo.booklife",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#14173F"
+      }
+    },
+    "owner": "0417",
+    "extra": {
+      "eas": {
+        "projectId": "b5ce3f3f-3f9c-4279-b84f-fd93070d0e12"
+      }
+    }
+  }
+}
