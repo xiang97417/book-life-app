@@ -6,6 +6,7 @@ export default function App(){
   return (<View style={styles.root}><StatusBar hidden/>
     <WebView originWhitelist={['*']} source={{html:gameHtml, baseUrl:'https://localhost/'}}
       javaScriptEnabled domStorageEnabled allowFileAccess
+      scalesPageToFit={false} textZoom={100}
       mediaPlaybackRequiresUserAction={false} setSupportMultipleWindows={false}
       style={styles.web}/></View>);
 }
